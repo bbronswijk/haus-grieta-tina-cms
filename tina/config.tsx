@@ -21,7 +21,7 @@ export default defineConfig({
     tina: {
       mediaRoot: "",
       publicFolder: "public",
-      static: true,
+      static: false,
     },
   },
   schema: {
